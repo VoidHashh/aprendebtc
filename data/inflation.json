@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-20T06:43:59.037Z",
+  "updated": "2026-09-20T10:44:59.494Z",
   "seed": false,
   "note": "Datos reales, media anual. US: FRED CPIAUCSL (1982-84=100) desde 1971. EU: Eurostat prc_hicp_midx EA (2015=100) desde 1996. El poder de compra se ancla en el origen fiat de cada moneda ($ 1971, EUR 1999); el valor real de BTC se mide desde 2010. El anio en curso es media de los meses disponibles.",
   "us": {
@@ -10,8 +10,8 @@
       "index": 40.48
     },
     "latestMonth": {
-      "date": "2026-07",
-      "v": 332.813
+      "date": "2026-08",
+      "v": 334.131
     },
     "annual": [
       {
@@ -236,7 +236,7 @@
       },
       {
         "year": 2026,
-        "index": 330.87
+        "index": 331.28
       }
     ]
   },
